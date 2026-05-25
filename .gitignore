@@ -1,0 +1,46 @@
+# --- Entorno Virtual ---
+.venv/
+venv/
+env/
+ENV/
+bin/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# --- Variables de entorno (SEGURIDAD) ---
+.env
+.venv
+.secrets
+
+# --- VS Code ---
+.vscode/
+
+# --- Otros ---
+*.log
+.DS_Store
+
+# Outputs con material criptográfico
+trofeos/
+decrypted/
+
+# Config con last_trofeo y defaults (puede contener paths sensibles)
+config.json

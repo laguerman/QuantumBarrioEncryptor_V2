@@ -1,0 +1,7 @@
+[project]
+name = "QuantumBarrioEncryptor_V2"
+toolchain = "python"
+
+[clean]
+python_pycache = true
+skip_paths = .git,decrypted,mensajes,trofeos
